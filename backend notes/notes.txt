@@ -21,3 +21,6 @@ app.METHOD(PATH, HANDLER) --->
 METHOD is the HTTP method, PATH is the URL route like /teas/:id, and HANDLER is the function (req, res) => {...} that runs 
 when a request matches both.
 
+//ENV FILE USE AND NEED FOR DEPLOYEMENT --->    
+.env file is used to store all the secret and confidential variables. such as port no. api key. 
+it is downloaded as a package. 
