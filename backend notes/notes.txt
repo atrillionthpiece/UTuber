@@ -1,0 +1,23 @@
+//EXPRESS GETTING STARTED 
+
+"const app = express()"
+
+here app is an object, it is very powerful and has many things init.
+
+(req, res) = these are objects that are taken by every get request. 
+
+//USING APP IN INDEX.JS
+
+It can be used do many different tasks like handling GET, POST , DELETE request. it is used too make port 
+listen to a port assigend. 
+
+//app.use(express.json()) MEANING --->
+this line tells the express to take the json data and add it to req.body. 
+express.json() = it is a middleware.
+body data comes in stream of text so without this line req.body will be undefined.
+
+app.METHOD(PATH, HANDLER) ---> 
+
+METHOD is the HTTP method, PATH is the URL route like /teas/:id, and HANDLER is the function (req, res) => {...} that runs 
+when a request matches both.
+

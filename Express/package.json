@@ -1,0 +1,23 @@
+{
+  "name": "project_2",
+  "version": "1.0.0",
+  "description": "a simple express go through",
+  "keywords": [
+    "express",
+    "project"
+  ],
+  "license": "ISC",
+  "author": "zaid fahim ansari",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "zaid": "node index.js",
+    "ansari": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
