@@ -74,3 +74,88 @@ so it looks and reads like normal step-by-step code, instead of nested callbacks
 7.dotenv
 8.bcrypt -> for encryption purpose
 9.nodemon
+
+//JS -->
+JavaScript is a multi-paradigm language, so it isn't purely one type. It supports several styles of programming.
+
+Its main characteristics
+High-level: you don't manage memory or hardware details manually.
+Interpreted / JIT-compiled: it runs directly in the browser or Node.js without a separate compile step by you.
+Dynamically typed: variables don't have fixed types (let x = 5; x = "hello"; is valid).
+Single-threaded with an event loop: this is why callbacks and async/await exist.
+
+JavaScript uses prototype-based inheritance: objects inherit directly from other objects. Since ES6 (2015), 
+it also has the class keyword, which looks like classic OOP:
+
+
+//CONSTRUCTOR AND CLASS --->
+
+**without inheritance**
+class ClassName {
+  constructor(param1, param2) {
+    this.param1 = param1;
+    this.param2 = param2;
+  }
+
+  methodName() {
+    // code
+  }
+}
+
+const obj = new ClassName("a", "b");
+class: keyword to declare it. By convention the name starts with a capital letter (User, not user).
+constructor: runs automatically when you use new. It sets up the object's properties. A class can have only one.
+Methods: written without the function keyword and without commas between them.
+new: creates an object (instance) from the class.
+
+**inheritance**
+
+class Teacher extends User {
+  constructor(username, password, course) {
+    super(username, password); // must come before using `this`
+    this.course = course;
+  }
+
+  greet() {
+    return super.greet() + ", I teach " + this.course;
+  }
+}
+extends: inherits from another class.
+super(...): calls the parent constructor. It must be called first in the child constructor.
+super.method(): calls the parent's version of a method.
+
+//HIGHER ORDER FUNCTION --->
+
+"A higher-order function is a function that takes another function as an argument or returns a function,
+ which lets us pass behavior around and call it when needed."
+
+//FIRST CLASS FUNCTION --->
+JavaScript has first-class functions, meaning functions are values like numbers or strings. You can store them in variables, 
+pass them into other functions, and return them from functions. 
+HOFs are what you build using that ability.
+
+//ASYNC AND AWAIT --->
+async and await are keywords that let you write asynchronous code 
+(code that takes time, like fetching data) in a way that reads like normal, top-to-bottom code.
+
+await pauses the async function until a Promise finishes, then gives you the result. 
+It only works inside an async function (or at the top level of an ES module).
+
+//PROMISES --->
+A Promise is an object representing a value that will be available later.
+It has three states: pending, fulfilled (success), or rejected (error)
+
+eg. // Callbacks
+getUser(id, (user) => {
+  getPosts(user, (posts) => console.log(posts));
+});
+
+// Promises
+getUser(id)
+  .then(user => getPosts(user))
+  .then(posts => console.log(posts));
+
+// async/await
+const user = await getUser(id);
+const posts = await getPosts(user);
+console.log(posts);
