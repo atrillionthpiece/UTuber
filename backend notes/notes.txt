@@ -43,4 +43,34 @@ Winston logs anything you choose: errors, app events, debug info, with full cont
 async/await lets you write asynchronous code (things that take time, like network requests or file reads) 
 so it looks and reads like normal step-by-step code, instead of nested callbacks or long .then() chains.
 
-//
+//BASIC CONFIFIGURATION FOR A PROJECT ---->
+
+**Folder System**
+/src 
+    /controller -> //for logic handling
+    /db  -> //sole purpose to connect to the database
+    /routes -> //this handles all the endpoints in project
+    /models -> //here we have all the database model eg. user.model, project.model
+    /middlewares -> //this will hae all custom middleware written by us 
+    /validators -> //all the custom validators defined by us
+    /utils -> //will have all the constructor used for the project
+    app.js ->  //use express here
+    index.js -> //make the server
+    constants.js -> //not confidential variables 
+    logger.js -> //advance loggers 
+
+/root-Folder
+    .env //for storing confidential docs
+    .gitignore //helps to safely push on github
+    .prettier 
+
+**Dependencies**
+1.CORS -> for managing cors errors
+2.express 
+3.mongoose
+4.morgan
+5.winston
+6.jsonwebtoken
+7.dotenv
+8.bcrypt -> for encryption purpose
+9.nodemon
