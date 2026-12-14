@@ -1,4 +1,2 @@
 .env 
-.prettierignore
-.prettierrc
 app.log
