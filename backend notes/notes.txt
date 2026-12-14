@@ -24,3 +24,23 @@ when a request matches both.
 //ENV FILE USE AND NEED FOR DEPLOYEMENT --->    
 .env file is used to store all the secret and confidential variables. such as port no. api key. 
 it is downloaded as a package. 
+it is  standard method used. 
+
+//WHAT ARE ADVANCE LOGGERS LIKE WINSTON AND MORGAN ---->
+it logs into your console, it saves the data in different file name app.log and we can have customised log message.
+
+console.log is fine while learning, but in a real app it falls short. It has no severity levels (you can't tell a debug note from a crash), no timestamps, 
+it only prints to the terminal and disappears when the server restarts, and you can't easily switch it off in production. Advanced loggers fix this: they add levels, timestamps,
+ structured formats like JSON, and can save logs to files or send them to external services.
+
+In Express, the two most common tools solve two different problems:
+
+Morgan logs HTTP requests automatically: every request that hits your server.
+Winston logs anything you choose: errors, app events, debug info, with full control over where it goes.
+
+//ASYNC AWAIT FUNCTIONS 
+
+async/await lets you write asynchronous code (things that take time, like network requests or file reads) 
+so it looks and reads like normal step-by-step code, instead of nested callbacks or long .then() chains.
+
+//
