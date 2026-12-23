@@ -159,3 +159,10 @@ getUser(id)
 const user = await getUser(id);
 const posts = await getPosts(user);
 console.log(posts);
+
+//THIS AND NEW KEYWORD --->
+this refers to the object a function is running on, 
+and new creates a fresh object from a class or constructor, making this point to it. 
+
+//HealthCheck Router 
+it is an endpoint to check wether everything is working fine or not. 

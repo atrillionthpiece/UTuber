@@ -38,4 +38,11 @@ app.use(express.json({limit : "16kb"}))
 app.use(express.urlencoded({extended: true , limit : "16kb"}))
 app.use((express.static("public")))
 
+//Routes 
+//importing routes
+import healthchecktouter from "./routes/HealthCheck.router.routes.js"
+
+//HealthCheck Routes
+app.use("/app/v1/healthCheck", healthchecktouter);
+
 export { app };
