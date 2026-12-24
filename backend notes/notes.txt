@@ -166,3 +166,21 @@ and new creates a fresh object from a class or constructor, making this point to
 
 //HealthCheck Router 
 it is an endpoint to check wether everything is working fine or not. 
+
+//MIDDLEWARE ->
+Express is a routing and middleware web framework with minimal functionality of its own: an Express application 
+is essentially a series of middleware function calls executed during the request-response cycle.
+
+Middleware functions can perform the following tasks:
+
+Execute any code.
+Modify the request and response objects.
+End the request-response cycle.
+Pass control to the next middleware function.
+If a middleware function does not end the request-response cycle, 
+it must call next() to pass control to the next middleware function. Otherwise, the request will be left hanging.
+
+//JWT-->
+JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information 
+between parties as a JSON object. This information can be verified and trusted because it is digitally signed. 
+JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.

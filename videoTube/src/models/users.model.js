@@ -3,6 +3,8 @@
  */
 
 import mongoose, {Schema} from "mongoose";
+import jwt from "jsonwebtoken";
+import { configDotenv } from "dotenv";
 
 //new schema is a method in which we provide some object
 const UserSchema = new Schema(
@@ -55,6 +57,33 @@ const UserSchema = new Schema(
         timestamps:true
     }
 )
+
+userSchema.methods.generateAccessToken = function (){
+    //short lived access token.
+    jwt.sign({
+        _id : this._id,
+        email: this.email,
+        username: this.username,
+        fullname: this.fullname
+    }, 
+    process.env.ACCESS_TOKEN_SECRET,
+    {
+        expiresIn: process.env.ACCESS_TOKEN_EXPIRY
+    }
+)
+}
+
+userSchema.methods.generateRefreshToken = function (){
+    //short lived access token.
+    jwt.sign({
+        _id : this._id
+    }, 
+    process.env.REFRESH_TOKEN_SECRET,
+    {
+        expiresIn: process.env.REFRESH_TOKEN_EXPIRY
+    }
+)
+}
 
 //we will never refer UserSchema we will always refer user back. 
 export const User = mongoose.model("User", UserSchema);
