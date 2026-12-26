@@ -43,8 +43,14 @@ app.use(cookieparser())
 //Routes 
 //importing routes
 import healthchecktouter from "./routes/HealthCheck.router.routes.js"
+import UserRegistration from "./routes/user.route.js"
+import errorHandler from "./middleware/error.middleware.js";
+
 
 //HealthCheck Routes
 app.use("/app/v1/healthCheck", healthchecktouter);
+app.use("/app/v1/user/", UserRegistration);
 
+
+app.use(errorHandler)
 export { app };
