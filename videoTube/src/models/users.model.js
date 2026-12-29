@@ -58,7 +58,7 @@ const UserSchema = new Schema(
     }
 )
 
-userSchema.methods.generateAccessToken = function (){
+UserSchema.methods.generateAccessToken = function (){
     //short lived access token.
     jwt.sign({
         _id : this._id,
@@ -73,7 +73,7 @@ userSchema.methods.generateAccessToken = function (){
 )
 }
 
-userSchema.methods.generateRefreshToken = function (){
+UserSchema.methods.generateRefreshToken = function (){
     //short lived access token.
     jwt.sign({
         _id : this._id
