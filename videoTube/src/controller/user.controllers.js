@@ -158,4 +158,8 @@ const loginUser = asyncHandler(async (req, res) =>{
 
 })
 
+const logoutUser = asynchandler(async (req, res) => {
+    
+})
+
 export default {UserRegistration};
