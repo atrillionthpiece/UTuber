@@ -206,3 +206,6 @@ NOTE: Multer will not process any form which is not multipart (multipart/form-da
     //password check
     //access and referesh token
     //send cookie
+
+//MIDDLEWARE --->
+Something in the middle, it is a controller all along but works in between request and response.
